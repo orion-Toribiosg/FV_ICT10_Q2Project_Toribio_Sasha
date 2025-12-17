@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEATWORK1</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+<script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+</head>
+<style>
+    #firstbox {
+            width: 800px;
+            margin: 0 auto;
+            color: #7B904B;
+			padding: 20px;
+			border-radius: 10px;
+			box-shadow: 0 6px 6px rgba(0,0,0,0.1);
+			background-color: #285943;
+            text-align: center;
+            text-size-adjust: 100px;
+    }
+    #outputthings {
+            width: 800px;
+            margin: 0 auto;
+            color: #7B904B;
+			padding: 20px;
+			border-radius: 10px;
+			box-shadow: 0 6px 6px rgba(0,0,0,0.1);
+			background-color: #285943;
+            text-align: center;
+            text-size-adjust: 100px;
+    }
+    body {
+        background-color: darkolivegreen;
+    }
+    nav {
+        background-color: #222;
+        padding: 10px 0;
+  }
+    nav ul {
+        list-style: none;
+        display: flex;
+        justify-content: center;
+        margin: 0;
+        padding: 0;
+  }
+    nav ul li {
+        margin: 0 20px;
+  }
+    nav ul li a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+  }
+    nav ul li a:hover {
+        color: #D36135;
+  }
+</style>
+<body>
+    <nav>
+  <ul>
+    <li><a href="index2.html">Homepage</a></li>
+    <li><a href="index1.html">GWA Calculator</a></li>
+    <li><a href="index.html">Club Information</a></li>
+  </ul>
+    </nav>
+<pre type="text" id="string"></pre> 
+</br>
+<h1 style="text-align: center; color: #E6AA68;">Student Grade Calculator</h1>
+<div id="firstbox" class="col-md-4">
+    <label> First Name </label> <br/> <!--text inputs-->
+    <input type="text" id="input1" placeholder="Input detail..."> <br/><br/><br/>
+    <label> Last Name </label> <br/>
+    <input type="text" id="input2" placeholder="Input detail..."><br/><br/><br/> </br>
+
+    <label> Science: </label> <!--numerical inputs for grades of each subject-->
+    <input type="number" id="input3" placeholder="Input detail..."> <br/><br/> <br/>
+    <label> Math: </label>
+    <input type="number" id="input4" placeholder="Input detail..."> <br/><br/> <br/>
+    <label> English: </label> 
+    <input type="number" id="input5" placeholder="Input detail..."> <br/><br/> <br/>
+    <label> Filipino: </label> 
+    <input type="number" id="input6" placeholder="Input detail..."> <br/><br/> <br/>
+    <label> ICT: </label> 
+    <input type="number" id="input7" placeholder="Input detail..."> <br/><br/> <br/>
+    <label> PE: </label> 
+    <input type="number" id="input8" placeholder="Input detail..."> <br/><br/> </br>
+
+    <button py-click="general_weighted_average">Calculate GWA</button> <!--button where data from .py file is transmitted and shown on screen-->
+</div>
+</br> </br> </br>
+<div id="outputthings">    <!--Contains all the outputs that when button above is clicked will show-->
+    <div id="student_info"></div> </br>
+    <div id="summary"></div> </br>
+    <div id="output5"></div> </br> 
+</div>
+</br> </br> </br> </br> 
+    <script type="py" src="main.py">  
+    </script>
+     <!--References: 
+     Image reference:
+      Chylibi, H. (n.d.). Freepik [School background school items and stationery on a green background]. FREEPIK. https://www.freepik.com/premium-vector/school-background-school-items-stationery-green-background-hand-drawn-vector-illustration_49184576.htm -->
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SKILLS TEST</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+<script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+<style>
+    body {
+        background-color: darkolivegreen;;
+    }
+    select {
+    width: 200px;
+    height: 30px;   
+    font-size: 18px; 
+    padding: 5px;
+    }
+    #School { 
+        color: #ECE4B7;
+			padding: 20px;
+            width: 700px;
+            margin: 0 auto;
+			border-radius: 10px;
+			box-shadow: 0 6px 6px rgba(0,0,0,0.1);
+			background-color: #E6AA68;
+            text-align: center;
+            text-size-adjust: 100px;
+    }
+    #optionsstuff {
+        color: #E6AA68;
+			padding: 20px;
+            width: 650px;
+            margin: 0 auto;
+			border-radius: 10px;
+			box-shadow: 0 6px 6px rgba(0,0,0,0.1);
+			background-color: #D36135;
+            text-align: center;
+            text-size-adjust: 100px;
+    }
+    #output1 {
+        color: #D36135;
+			padding: 20px;
+            width: 500px;
+            margin: 0 auto;
+			border-radius: 10px;
+			box-shadow: 0 6px 6px rgba(0,0,0,0.1);
+			background-color: #ECE4B7;
+            text-align: center;
+            text-size-adjust: 100px;
+    }
+    nav {
+        background-color: #222;
+        padding: 10px 0;
+  }
+    nav ul {
+        list-style: none;
+        display: flex;
+        justify-content: center;
+        margin: 0;
+        padding: 0;
+  }
+    nav ul li {
+        margin: 0 20px;
+  }
+    nav ul li a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+  }
+    nav ul li a:hover {
+        color:#D36135;
+  }
+</style>
+</head>
+<body>
+    <nav>
+  <ul>
+    <li><a href="index2.html">Homepage</a></li>
+    <li><a href="index1.html">GWA Calculator</a></li>
+    <li><a href="index.html">Club Information</a></li>
+  </ul>
+    </nav>
+
+    <br> <br>
+    <div id="School">
+    <h1>School Club Information</h1>
+    </div>
+    <pre type="text" id="string"></pre>
+    <br> <br>
+    <div id="optionsstuff">
+    <h3 style="font-family: Times New Roman;">Choose an option:</h3>
+    <br>        <!--This is where the options for the different clubs are; values are related to the dictionaries in the main.py-->
+    <select id="Dropdownbox" name="options">
+        <option value="CAC">CAC</option>
+        <option value="GLEE">Glee</option>
+        <option value="SOCSCI">SocSci</option>
+        <option value="MATH">Math</option>
+        <option value="SCI">Science</option>
+        <option value="BAND">Band</option>
+    </select>
+
+      <button style="color: red" py-click="show_details">Get Club Information</button>
+<br/> <br/> 
+</div> 
+<br> <br> <br>        <!--This is where the personal div for the output/message appears/transmits-->
+    <div id="output1">
+    <br> <br> 
+    </div>
+</div>
+    <py-script src="main.py"></py-script>
+</body>
+</html>
